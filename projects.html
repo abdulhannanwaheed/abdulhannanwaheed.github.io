@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects – Abdul Hannan Waheed</title>
+<meta name="description" content="Documented security labs: Active Directory, Wazuh SIEM, and Microsoft Sentinel with Defender XDR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projects">
+<div class="wrap">
+<nav class="nav" aria-label="Main"><a class="brand" href="index.html">A. H. Waheed</a><div class="navlinks"><a href="index.html">Home</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="projects.html" aria-current="page">Projects</a><a href="education.html">Education</a><a href="contact.html">Contact</a></div></nav>
+<main>
+<h1 class="ph">Projects</h1>
+<p class="role">Three home labs where I practise hardening, detection and response. Each one is documented on GitHub, with names, hostnames and credentials removed before publishing.</p>
+<div class="stack">
+<article class="glow">
+  <h2>Active Directory security lab</h2>
+  <div class="meta"><a href="https://github.com/your-handle">View on GitHub</a></div>
+  <p>A test domain for practising how Active Directory is attacked and how to defend it. [Add what you built, e.g. domain controller, member servers, workstations, users and OUs.]</p>
+  <ul>
+    <li>Focus areas: AD hardening, and Kerberoasting attack and detection.</li>
+    <li>[Add one thing you found or learned that surprised you]</li>
+  </ul>
+</article>
+<article class="glow">
+  <h2>Wazuh SIEM lab</h2>
+  <div class="meta"><a href="https://github.com/your-handle">View on GitHub</a></div>
+  <p>A working Wazuh deployment collecting events from lab machines, used to practise detection rule engineering. [Add the number of agents, log sources and any custom rules you wrote.]</p>
+  <ul>
+    <li>Focus areas: deployment, alert triage, and writing and tuning detection rules.</li>
+    <li>[Add a specific detection you built and what it catches]</li>
+  </ul>
+</article>
+<article class="glow">
+  <h2>Microsoft Sentinel and Defender XDR lab</h2>
+  <div class="meta"><a href="https://github.com/your-handle">View on GitHub</a> · Self-initiated, built alongside my day job</div>
+  <p>A lab tenant covering Defender for Endpoint, Defender for Identity, Defender for Office 365 and Defender for Cloud Apps, with Microsoft Sentinel as the SIEM on top.</p>
+  <ul>
+    <li>Sentinel features configured: analytics rules, automation rules and playbooks (Logic Apps), watchlists, workbooks, data connectors, and advanced hunting with KQL.</li>
+    <li>Built on my own initiative, with documentation that shows the work.</li>
+    <li>[Add one detection or playbook you built and what it does]</li>
+  </ul>
+</article>
+<article class="glow">
+  <h2>Up next: detection and response write-ups</h2>
+  <div class="meta">In progress</div>
+  <p>Incident response runbooks and detection rule write-ups for the labs above, plus a lab focused on custom detections, automated investigation, and automation with PowerShell and Python.</p>
+</article>
+</div>
+</main>
+<footer>© <span id="yr">2026</span> Abdul Hannan Waheed · Sydney, NSW</footer>
+</div>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
+<script src="app.js"></script>
+</body>
+</html>

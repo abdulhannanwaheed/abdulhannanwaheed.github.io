@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home – Abdul Hannan Waheed</title>
+<meta name="description" content="Desktop Support Engineer in Sydney with five years of enterprise endpoint experience and hands-on security labs in Active Directory, Wazuh and Microsoft Sentinel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div class="wrap">
+<nav class="nav" aria-label="Main"><a class="brand" href="index.html">A. H. Waheed</a><div class="navlinks"><a href="index.html" aria-current="page">Home</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="education.html">Education</a><a href="contact.html">Contact</a></div></nav>
+<main>
+<header>
+  <h1>Abdul Hannan Waheed</h1>
+  <p class="role">Desktop Support Engineer in Sydney with five years of enterprise endpoint experience, building toward blue team and security engineering through hands-on labs.</p>
+  <span class="status"><span class="dot" aria-hidden="true"></span>Open to mid-level IT support and junior cyber security roles</span>
+  <div class="links"><a class="btn" href="resume.pdf" download>Download CV (PDF)</a><a href="projects.html">See my security labs</a><a href="contact.html">Get in touch</a></div>
+</header>
+<div class="stage-grid">
+  <div class="stagebox">
+    <canvas id="stage" role="img" aria-label="Animated diagram of six work areas, shown as agents, passing tasks to and from Hannan. The same agents are listed below."></canvas>
+    <div id="tip" class="tip" hidden></div>
+    <p class="hint">Move your cursor over the agents. Click one to dispatch a task.</p>
+  </div>
+  <div class="logbox"><h2 class="h">Agent activity <span class="sim">simulated</span></h2><ol id="log" aria-live="off"></ol></div>
+</div>
+<ul id="agentlist" class="agentlist" aria-label="Agents"></ul>
+<section class="s">
+  <h2 class="h">About me</h2>
+  <p>I'm a Desktop Support Engineer at Systems Logics in Sydney, with more than five years of enterprise desktop and endpoint support behind me. Day to day, that means keeping people productive on managed Windows devices while keeping those devices and the accounts behind them in a known, secure state. I work in Active Directory, Microsoft 365, Intune and Azure, and alongside WDAC application control and Palo Alto firewalls.</p>
+  <p>I hold a Bachelor of Cyber Security, and I've spent my own time turning it into practical skill. I've built an Active Directory security lab, a Wazuh SIEM lab, and a Microsoft Sentinel and Defender XDR lab, and I document each one so the work can be checked.</p>
+  <p>Support work taught me how environments behave in practice: what breaks, what users work around, and where a security control helps or gets in the way. I want to take that into a mid-level IT support role, or into a junior blue team or security engineering role where I can spend more of my day on detection and response.</p>
+</section>
+<section class="s">
+  <h2 class="h">What I bring</h2>
+  <div class="cards">
+    <article class="glow"><h3>Operational grounding</h3><p>Five years supporting real users on managed Windows fleets means I know how controls land in practice: what breaks, what gets worked around, and what people need to be told.</p></article>
+    <article class="glow"><h3>Hands-on security practice</h3><p>I build labs to practise detection and hardening rather than just read about them: Active Directory, Wazuh, and Microsoft Sentinel with Defender XDR.</p></article>
+    <article class="glow"><h3>A documentation habit</h3><p>I write up what I build and sanitise it before publishing, so anyone reviewing my work can follow what I did and why.</p></article>
+  </div>
+</section>
+<section class="s">
+  <div class="cards">
+    <a class="card glow" href="experience.html"><b>Experience</b><span>Five years in enterprise support</span></a>
+    <a class="card glow" href="skills.html"><b>Skills</b><span>Six areas, one team of agents</span></a>
+    <a class="card glow" href="projects.html"><b>Projects</b><span>Three documented security labs</span></a>
+    <a class="card glow" href="education.html"><b>Education</b><span>Bachelor of Cyber Security</span></a>
+  </div>
+</section>
+</main>
+<footer>© <span id="yr">2026</span> Abdul Hannan Waheed · Sydney, NSW</footer>
+</div>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
+<script src="app.js"></script>
+</body>
+</html>
